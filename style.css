@@ -1,0 +1,56 @@
+body {
+  background: #f2f2f2;
+  padding: 40px;
+}
+
+.container {
+  width: 400px;
+  margin: auto;
+}
+
+.box {
+  background: #fff;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.box-header {
+  padding: 16px;
+  font-weight: bold;
+}
+
+.box-content {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 16px;
+  transition: max-height 0.4s ease;
+}
+
+.box.active .box-content {
+  max-height: 300px;
+  padding-bottom: 16px;
+}
+
+.options {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.color {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+}
+
+.red { background: red; }
+.blue { background: blue; }
+.green { background: green; }
+
+.sizes button {
+  margin-right: 10px;
+  padding: 5px 10px;
+}
